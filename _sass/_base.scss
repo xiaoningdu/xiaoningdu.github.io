@@ -26,7 +26,7 @@ hr {
 table {
   td,
   th {
-    font-size: .92rem;
+    font-size: 0.92rem;
   }
 
   th {
@@ -48,11 +48,10 @@ table.table a {
   }
 }
 
-
-body{
-  Font-family: 'Arvo', "Helvetica Neue", Helvetica, Arial, sans-serif;
-  Font-size:0.92rem;
-//  Font-family: 'Merriweather';
+body {
+  font-family: "Arvo", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 0.92rem;
+  //  Font-family: 'Merriweather';
 }
 
 .table-dark {
@@ -190,14 +189,13 @@ blockquote {
     margin-bottom: 5px;
     margin-top: 5px;
     font-family: monospace;
-    font-size: .82rem;
+    font-size: 0.82rem;
     p {
       display: inline-block;
       margin: 0;
     }
   }
 }
-
 
 .profile.float-right {
   margin-left: 1rem;
@@ -357,11 +355,10 @@ blockquote {
   }
 }
 
-
 // News
 
 .table-responsive {
- margin-bottom: 18px;
+  margin-bottom: 18px;
 }
 
 .news table td {
@@ -381,7 +378,7 @@ blockquote {
 
 .news table .announcement {
   width: 90%;
-  Text-align: justify;
+  text-align: justify;
 }
 
 // Social (bottom)
@@ -696,11 +693,11 @@ footer.sticky-bottom {
       margin-bottom: 1rem;
 
       .title {
-        Font-family: 'Merriweather';
+        font-family: "Merriweather";
         font-weight: bold;
         //Font-style: italic;
-        Font-size: 1.05rem;
-        Color: var(--global-text-color-dark)
+        font-size: 1.05rem;
+        color: var(--global-text-color-dark);
       }
 
       .author {
@@ -756,7 +753,7 @@ footer.sticky-bottom {
           }
         }
 
-       p.btn {
+        p.btn {
           color: var(--global-highlight-color);
           border: 1px solid var(--global-highlight-color);
           padding-left: 1rem;

@@ -20,5 +20,4 @@ Below are the selected publications, check my [Google Scholar](https://scholar.g
 
 {% bibliography %}
 
-
 </div>
