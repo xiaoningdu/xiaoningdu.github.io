@@ -828,6 +828,7 @@ footer.sticky-bottom {
 // Rouge Color Customization
 figure.highlight {
   margin: 0 0 1rem;
+  max-width: 100%; // override the small figure/img max-width above so code blocks (e.g. BibTeX) aren't clipped
 }
 
 pre {
